@@ -59,6 +59,10 @@ We benchmark tools on **four real secondhand inputs** instead of studio-lit soli
 | **Vinted Tag-to-Copy Writer**   | [Vinted Description Generator](https://aiclotheschange.net/vinted-description-generator)                                                                                                          | Reads neck/care tags → 40–60 char SEO titles & honest copy      |
 | **Cross-Platform Margin Math**  | [Depop](https://aiclotheschange.net/depop-fee-calculator) · [Vinted](https://aiclotheschange.net/vinted-fee-calculator) · [eBay Fee Calculators](https://aiclotheschange.net/ebay-fee-calculator) | Verified 2026 fee tables (US/UK/EU/AU/CA) & max thrift buy cost |
 
+### Open Fee-Schedule Spec Matrices (`./calculators/`)
+
+- [eBay 2026 Fee Schedule & Verification Vectors](./calculators/ebay-2026-fee-matrix.md) — US/UK/CA/AU/DE constants, 12-category matrix (`progressive` vs `flat_threshold` vs `$150` sneaker cliff), and 7 deterministic test vectors.
+
 ---
 
 ## INAD-Safe Marketplace Compliance Checklist
@@ -71,3 +75,4 @@ We benchmark tools on **four real secondhand inputs** instead of studio-lit soli
 ## Changelog
 
 - `2026-12-20`: Initial 2026 verified benchmark published with 7-tool pricing matrix, 4 real thrift stress-test outputs, and free fee-calculator references.
+- `2026-12-22`: Added [calculators/ebay-2026-fee-matrix.md](./calculators/ebay-2026-fee-matrix.md) with verified 2026 eBay US/UK/CA/AU/DE constants, 12-category rules, and deterministic test vectors.
