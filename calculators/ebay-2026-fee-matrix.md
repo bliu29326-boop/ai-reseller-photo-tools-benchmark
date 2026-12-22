@@ -73,11 +73,24 @@
 
 ---
 
-## 5. Related Open Benchmarks & Live Tools
+## 5. 2026 Free eBay Fee Calculator Feature Comparison (Publicly Verified)
+
+*Checked live on `2026-12-22` (no logins used; symmetric Best Fit + Main Limitation per tool):*
+
+| Free Calculator | Sales Tax in Fee Basis? | Promoted Listings & Store Tier? | Reverse Price / Target Profit? | Max Thrift Buy Cost & Store Break-Even? | Multi-Region (US + UK 0% Private / 0.35% ROF) | Cross-Platform Payout Table (Same Order)? | Best Fit & Main Limitation |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **[AI Clothes Changer eBay Fee Calculator](https://aiclotheschange.net/ebay-fee-calculator)** | Yes (presets & custom %) | Yes (plus Top Rated Plus `-10%` & Below Standard `+6%`) | Yes (binary-search solver + `$150`/`£100` sneaker cliff snap) | Yes (dedicated Max Buy Cost mode + Basic Store break-even orders/mo) | Yes (US, UK 0% Private vs. Business + 0.35% ROF, CA, AU, DE) | Yes (US: Vinted, Depop, Mercari, StockX, Poshmark; regional presets for UK/DE/CA/AU) | **Best fit:** Clothing & sneaker resellers needing Reverse/Max Buy sourcing math, US/UK parity, and side-by-side resale payouts without login. **Main limitation:** Fixed-price focused (no Auction reserve/subtitle upgrade fee estimator or product-research database). |
+| **[ZIK Analytics](https://www.zikanalytics.com/ebay-fee-calculator)** | Yes (`%` or fixed amount) | Yes (`Promotion %`, store tier, seller status) | Not surfaced on standard single-mode form | Break-even `%` reference for research dashboard | US-focused main page (`13.6%`, `$0.30` / `$0.35` insertion) | Single-platform (eBay) | **Best fit:** Sellers already using ZIK’s product-research suite who want fee math tied to dashboard metrics. **Main limitation:** No dedicated thrift Max Buy Cost mode or side-by-side Vinted/Depop/Poshmark payout table on the calculator page. |
+| **[SaleCalc (eBay)](https://www.salecalc.com/ebay)** | Yes (`Sales tax %` + `Tax on shipping`) | Yes (`None`–`Anchor/Enterprise` + `Promoted listing %`) | Yes (documented desired-profit backward mode) | No dedicated thrift Max Buy Cost mode on main page | Separate regional pages | Separate single-platform tabs (Poshmark, Mercari, etc.) | **Best fit:** Sellers needing Auction vs. Fixed Price toggles, listing upgrade fees (reserve/subtitle), and itemized worksheets. **Main limitation:** Single-platform view per page; no visible `$150` sneaker-cliff reverse solver or instant cross-platform table. |
+| **[FinalFeeCalc](https://www.finalfeecalc.com/)** | Yes (via optional field toggle) | Yes (via optional field toggles + Basic+ store) | Forward-focused form layout | Not prominently listed on main US page | Separate regional pages | Single-platform (eBay) | **Best fit:** Quick, minimal US final-value fee checks with optional toggles for Athletic Shoes, Books, and Bullion. **Main limitation:** Fewer sourcing workflows (no dedicated Max Buy Cost mode, Basic Store order-count break-even, or cross-platform payout table). |
+
+---
+
+## 6. Related Open Benchmarks & Live Tools
 
 - **Interactive Calculator (Forward / Reverse / Max Buy):** [eBay Fee Calculator (2026)](https://aiclotheschange.net/ebay-fee-calculator)
 - **eBay Hanger-to-3D White-Background Cover Workflow:** [AI ghost mannequin photography studio](https://aiclotheschange.net/ghost-mannequin-photography)
 - **Parent Repo Benchmark:** [`README.md`](../README.md) · Corrections / PRs or data inquiries: `contact@aiclotheschange.net`
 
 ## Changelog
-- `2026-12-22`: Added full 2026 eBay US/UK/CA/AU/DE schedule constants, 12-category matrix, and deterministic test vectors verified against `2026-12-18` official fee tables.
+- `2026-12-22`: Added full 2026 eBay US/UK/CA/AU/DE schedule constants, 12-category matrix, deterministic test vectors verified against `2026-12-18` official fee tables, and 4-tool public feature comparison matrix.
