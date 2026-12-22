@@ -1,6 +1,6 @@
 # eBay 2026 Fee Schedule & Verification Vectors (US / UK / CA / AU / DE)
 
-> **TL;DR (Verified 2026-12-22 against official eBay schedules checked 2026-12-18):** Most US eBay non-store orders charge **13.6% up to $7,500 (2.35% above) + $0.30 (≤$10) or $0.40 (>$10)** on the full buyer checkout total (`item + shipping + sales tax`). UK private sellers pay **0%** standard Final Value Fee (buyer pays protection fee); UK business sellers pay **11.9% (Clothing) / 12.9% (Most) + 0.35% Regulatory Operating Fee + £0.30/£0.40**. Interactive live calculator: [free 2026 eBay fee calculator](https://aiclotheschange.net/ebay-fee-calculator).
+> **TL;DR (Verified 2026-12-22 against official eBay schedules checked 2026-12-18):** Modeled in this [free 2026 eBay fee calculator](https://aiclotheschange.net/ebay-fee-calculator), most US eBay non-store orders charge **13.6% up to $7,500 (2.35% above) + $0.30 (≤$10) or $0.40 (>$10)** on the full buyer checkout total (`item + shipping + sales tax`). UK private sellers pay **0%** standard Final Value Fee (buyer pays protection fee); UK business sellers pay **11.9% (Clothing) / 12.9% (Most) + 0.35% Regulatory Operating Fee + £0.30/£0.40**.
 
 ---
 
