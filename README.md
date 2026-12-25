@@ -1,6 +1,6 @@
 # AI Reseller Photo Tools Benchmark (2026)
 
-> **Last verified:** `2026-12-24` · Open pricing, resolution, batch-workflow, and marketplace compliance benchmark for **Poshmark, Depop, Vinted, eBay, and Mercari** clothing resellers.
+> **Last verified:** `2026-12-25` · Open pricing, resolution, batch-workflow, and marketplace compliance benchmark for **Poshmark, Depop, Vinted, eBay, and Mercari** clothing resellers.
 
 Most "Best AI Fashion Model" lists benchmark tools for DTC Shopify brands shooting one SKU to sell 500 units. Secondhand resellers flip **one-of-one inventory** ($25–$55 ASP) on uneven weekly sourcing schedules—where $0.60/image fees and expiring monthly subscriptions destroy unit economics.
 
@@ -63,6 +63,7 @@ We benchmark tools on **four real secondhand inputs** instead of studio-lit soli
 
 - [eBay 2026 Fee Schedule & Verification Vectors](./calculators/ebay-2026-fee-matrix.md) — US/UK/CA/AU/DE constants, 12-category matrix (`progressive` vs `flat_threshold` vs `$150` sneaker cliff), and 7 deterministic test vectors.
 - [Depop 2026 Fee Schedule & Verification Vectors](./calculators/depop-2026-fee-matrix.md) — US/UK/AU/CA/EU constants, dual-basis rules (`processingFeeBasis` vs `commissionAndBoostBasis`), `12%` March 2026 Boosted Listings, Oct 28 US shipping tiers, and 9 deterministic test vectors.
+- [Vinted 2026 Fee Schedule & Verification Vectors](./calculators/vinted-2026-fee-matrix.md) — UK/US/EU constants (`0%` seller commission incl. Vinted Pro), `#1653` rename notice, `#1147` `£85+` verification gates, Terms §9 FX rules (`1.2%`/`3%`), buyer-budget cliff math, and 9 deterministic test vectors.
 
 ---
 
@@ -78,3 +79,4 @@ We benchmark tools on **four real secondhand inputs** instead of studio-lit soli
 - `2026-12-20`: Initial 2026 verified benchmark published with 7-tool pricing matrix, 4 real thrift stress-test outputs, and free fee-calculator references.
 - `2026-12-22`: Added [calculators/ebay-2026-fee-matrix.md](./calculators/ebay-2026-fee-matrix.md) with verified 2026 eBay US/UK/CA/AU/DE constants, 12-category rules, and deterministic test vectors.
 - `2026-12-24`: Added [calculators/depop-2026-fee-matrix.md](./calculators/depop-2026-fee-matrix.md) with verified 2026 Depop US/UK/AU/CA/EU constants, 12% Boosted Listings & Oct 28 US shipping rules, and 9 deterministic test vectors. Aligned annual floor rate to `$0.076/img`.
+- `2026-12-25`: Added [calculators/vinted-2026-fee-matrix.md](./calculators/vinted-2026-fee-matrix.md) with verified 2026 Vinted UK/US/EU constants, `#1653` rename & `#1147` verification rules, Terms §9 FX matrix, and 9 deterministic test vectors.
